@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yangi Yil 2025 - Maxsus Takliflar 🎄</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            min-height: 100vh;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        /* Snow Animation */
+        .snowflake {
+            position: fixed;
+            top: -10px;
+            z-index: 9999;
+            color: white;
+            font-size: 1em;
+            animation: fall linear infinite;
+        }
+
+        @keyframes fall {
+            to {
+                transform: translateY(100vh);
+            }
+        }
+
+        /* Header */
+        header {
+            background: rgba(139, 0, 0, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 20px 0;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 32px;
+            font-weight: 800;
+            color: #FFD700;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .timer {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 15px 30px;
+            border-radius: 50px;
+            color: white;
+            font-weight: 600;
+        }
+
+        /* Hero */
+        .hero {
+            padding: 80px 40px;
+            text-align: center;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 72px;
+            font-weight: 800;
+            margin-bottom: 20px;
+            text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3);
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            from {
+                text-shadow: 0 0 20px #fff, 0 0 30px #FFD700, 0 0 40px #FFD700;
+            }
+            to {
+                text-shadow: 0 0 30px #fff, 0 0 50px #FFD700, 0 0 60px #FFD700;
+            }
+        }
+
+        .hero p {
+            font-size: 24px;
+            margin-bottom: 40px;
+            opacity: 0.95;
+        }
+
+        /* Categories */
+        .categories {
+            max-width: 1400px;
+            margin: 0 auto 60px;
+            padding: 0 40px;
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .category-btn {
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .category-btn:hover,
+        .category-btn.active {
+            background: #FFD700;
+            color: #1e3c72;
+            border-color: #FFD700;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(255, 215, 0, 0.4);
+        }
+
+        /* Ads Grid */
+        .ads-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 40px 80px;
+        }
+
+        .ads-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        .ad-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            transition: all 0.4s;
+            position: relative;
+            cursor: pointer;
+        }
+
+        .ad-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        .ad-banner {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: #DC143C;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 700;
+            z-index: 10;
+            box-shadow: 0 4px 15px rgba(220, 20, 60, 0.5);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .ad-image {
+            width: 100%;
+            height: 220px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 80px;
+            position: relative;
+        }
+
+        .ad-content {
+            padding: 25px;
+        }
+
+        .ad-category {
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #DC143C;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .ad-title {
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: #1e3c72;
+        }
+
+        .ad-description {
+            font-size: 14px;
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .ad-price-row {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .old-price {
+            font-size: 18px;
+            color: #999;
+            text-decoration: line-through;
+        }
+
+        .new-price {
+            font-size: 28px;
+            font-weight: 800;
+            color: #DC143C;
+        }
+
+        .discount-badge {
+            background: #FFD700;
+            color: #1e3c72;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .ad-features {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+        }
+
+        .feature-tag {
+            background: #f0f0f0;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            color: #555;
+        }
+
+        .ad-button {
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(135deg, #DC143C 0%, #8B0000 100%);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .ad-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(220, 20, 60, 0.4);
+        }
+
+        /* Footer */
+        footer {
+            background: rgba(0, 0, 0, 0.9);
+            color: white;
+            padding: 60px 40px 30px;
+            margin-top: 80px;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .footer-content h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+            color: #FFD700;
+        }
+
+        .footer-content p {
+            font-size: 16px;
+            opacity: 0.8;
+            line-height: 1.8;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 42px;
+            }
+
+            .ads-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .header-content {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">🎄 YANGI YIL 2025</div>
+            <div class="timer" id="timer">⏰ Aksiya tugashiga: Yuklanmoqda...</div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1>🎅 YANGI YIL CHEGIRMALARI 🎄</h1>
+        <p>50% gacha chegirmalar! Cheklangan miqdorda!</p>
+    </section>
+
+    <div class="categories">
+        <button class="category-btn active" onclick="filterAds('all')">Barchasi</button>
+        <button class="category-btn" onclick="filterAds('electronics')">Elektronika</button>
+        <button class="category-btn" onclick="filterAds('fashion')">Kiyim</button>
+        <button class="category-btn" onclick="filterAds('home')">Uy-ro'zg'or</button>
+        <button class="category-btn" onclick="filterAds('beauty')">Go'zallik</button>
+        <button class="category-btn" onclick="filterAds('toys')">O'yinchoqlar</button>
+    </div>
+
+    <div class="ads-container">
+        <div class="ads-grid" id="adsGrid"></div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <h2>🎁 Yangi Yil Bayramingiz Muborak! 🎁</h2>
+            <p>Barcha mahsulotlar chegirma narxlarda! Yetkazib berish - BEPUL!</p>
+            <p style="margin-top: 20px;">📞 +998 90 123 45 67 | 📧 info@newyear2025.uz</p>
+            <p style="margin-top: 30px; opacity: 0.5;">© 2025 Yangi Yil Chegirmalari. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Create snowflakes
+        function createSnowflakes() {
+            const snowflakes = ['❄', '❅', '❆'];
+            for (let i = 0; i < 50; i++) {
+                const snowflake = document.createElement('div');
+                snowflake.className = 'snowflake';
+                snowflake.textContent = snowflakes[Math.floor(Math.random() * snowflakes.length)];
+                snowflake.style.left = Math.random() * 100 + '%';
+                snowflake.style.animationDuration = Math.random() * 3 + 5 + 's';
+                snowflake.style.opacity = Math.random();
+                snowflake.style.fontSize = Math.random() * 10 + 10 + 'px';
+                document.body.appendChild(snowflake);
+            }
+        }
+        createSnowflakes();
+
+        // Countdown timer
+        function updateTimer() {
+            const newYear = new Date('2025-01-01T00:00:00').getTime();
+            const now = new Date().getTime();
+            const distance = newYear - now;
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById('timer').innerHTML = 
+                `⏰ Aksiya tugashiga: ${days}kun ${hours}soat ${minutes}daq ${seconds}s`;
+        }
+        setInterval(updateTimer, 1000);
+        updateTimer();
+
+        // Ads data
+        const ads = [
+            {
+                id: 1,
+                category: 'electronics',
+                icon: '📱',
+                title: 'iPhone 15 Pro Max',
+                description: 'Eng so\'ngi iPhone modeli. 256GB xotira, A17 Pro chip',
+                oldPrice: '15 000 000',
+                newPrice: '12 000 000',
+                discount: '-20%',
+                features: ['256GB', 'Titanium', 'ProRAW']
+            },
+            {
+                id: 2,
+                category: 'electronics',
+                icon: '💻',
+                title: 'MacBook Air M3',
+                description: 'Yangi M3 chip bilan. 13.6" Liquid Retina displey',
+                oldPrice: '18 000 000',
+                newPrice: '14 400 000',
+                discount: '-20%',
+                features: ['M3 Chip', '16GB RAM', '512GB SSD']
+            },
+            {
+                id: 3,
+                category: 'electronics',
+                icon: '⌚',
+                title: 'Apple Watch Series 9',
+                description: 'GPS + Cellular. Health monitoring. Fitness tracker',
+                oldPrice: '6 000 000',
+                newPrice: '4 500 000',
+                discount: '-25%',
+                features: ['GPS', 'Health', 'Fitness']
+            },
+            {
+                id: 4,
+                category: 'electronics',
+                icon: '🎧',
+                title: 'AirPods Pro 2',
+                description: 'Active noise cancellation. Spatial audio. USB-C',
+                oldPrice: '3 500 000',
+                newPrice: '2 800 000',
+                discount: '-20%',
+                features: ['ANC', 'Spatial Audio', 'USB-C']
+            },
+            {
+                id: 5,
+                category: 'electronics',
+                icon: '📺',
+                title: 'Samsung QLED 4K TV 65"',
+                description: 'Quantum Dot texnologiyasi. Smart TV. HDR10+',
+                oldPrice: '12 000 000',
+                newPrice: '8 400 000',
+                discount: '-30%',
+                features: ['QLED', '4K', 'Smart TV']
+            },
+            {
+                id: 6,
+                category: 'electronics',
+                icon: '🎮',
+                title: 'PlayStation 5 Slim',
+                description: 'Disk versiya. 1TB SSD. 2 ta DualSense controller',
+                oldPrice: '8 000 000',
+                newPrice: '6 400 000',
+                discount: '-20%',
+                features: ['1TB', '2 Controllers', '4K Gaming']
+            },
+            {
+                id: 7,
+                category: 'fashion',
+                icon: '👔',
+                title: 'Erkaklar kurtka - Zara',
+                description: 'Premium qish kurtkasi. Suv o\'tkazmaydigan. M-XXL',
+                oldPrice: '2 500 000',
+                newPrice: '1 250 000',
+                discount: '-50%',
+                features: ['Waterproof', 'Premium', 'M-XXL']
+            },
+            {
+                id: 8,
+                category: 'fashion',
+                icon: '👗',
+                title: 'Ayollar ko\'ylagi - H&M',
+                description: 'Kechki libos. Turli ranglar. S-XL o\'lcham',
+                oldPrice: '1 800 000',
+                newPrice: '900 000',
+                discount: '-50%',
+                features: ['Evening', 'Colors', 'S-XL']
+            },
+            {
+                id: 9,
+                category: 'fashion',
+                icon: '👟',
+                title: 'Nike Air Max 270',
+                description: 'Sport poyabzal. Original. Barcha o\'lchamlar',
+                oldPrice: '2 000 000',
+                newPrice: '1 400 000',
+                discount: '-30%',
+                features: ['Original', 'Comfort', 'All Sizes']
+            },
+            {
+                id: 10,
+                category: 'fashion',
+                icon: '👜',
+                title: 'Michael Kors sumka',
+                description: 'Ayollar uchun sumka. Teri. Premium sifat',
+                oldPrice: '4 000 000',
+                newPrice: '2 400 000',
+                discount: '-40%',
+                features: ['Leather', 'Premium', 'Designer']
+            },
+            {
+                id: 11,
+                category: 'home',
+                icon: '🛋️',
+                title: 'Premium divan',
+                description: '3 o\'rindiqli. Yumshoq. Turli ranglar',
+                oldPrice: '8 000 000',
+                newPrice: '5 600 000',
+                discount: '-30%',
+                features: ['3-Seater', 'Soft', 'Colors']
+            },
+            {
+                id: 12,
+                category: 'home',
+                icon: '❄️',
+                title: 'Samsung muzlatgich',
+                description: 'Side-by-Side. No Frost. 600L hajm',
+                oldPrice: '9 000 000',
+                newPrice: '6 750 000',
+                discount: '-25%',
+                features: ['No Frost', '600L', 'Smart']
+            },
+            {
+                id: 13,
+                category: 'home',
+                icon: '🍳',
+                title: 'Tefal oshxona to\'plami',
+                description: 'Kostryulkalar va tovalar. Non-stick. 12 dona',
+                oldPrice: '2 500 000',
+                newPrice: '1 500 000',
+                discount: '-40%',
+                features: ['Non-stick', '12pc', 'Durable']
+            },
+            {
+                id: 14,
+                category: 'home',
+                icon: '☕',
+                title: 'Delonghi kofe mashina',
+                description: 'Avtomatik. Cappuccino. Espresso maker',
+                oldPrice: '5 000 000',
+                newPrice: '3 750 000',
+                discount: '-25%',
+                features: ['Auto', 'Cappuccino', 'Espresso']
+            },
+            {
+                id: 15,
+                category: 'beauty',
+                icon: '💄',
+                title: 'MAC kosmetika to\'plami',
+                description: 'Professional makiyaj to\'plami. 20 mahsulot',
+                oldPrice: '3 000 000',
+                newPrice: '1 800 000',
+                discount: '-40%',
+                features: ['Professional', '20pc', 'Premium']
+            },
+            {
+                id: 16,
+                category: 'beauty',
+                icon: '💅',
+                title: 'Manikur to\'plami',
+                description: 'Professional asboblar. To\'liq to\'plam',
+                oldPrice: '800 000',
+                newPrice: '480 000',
+                discount: '-40%',
+                features: ['Professional', 'Complete', 'Tools']
+            },
+            {
+                id: 17,
+                category: 'beauty',
+                icon: '🧴',
+                title: 'Dior parfyum to\'plami',
+                description: '5 ta original parfyum. 50ml har biri',
+                oldPrice: '4 500 000',
+                newPrice: '3 150 000',
+                discount: '-30%',
+                features: ['Original', '5 Scents', '50ml each']
+            },
+            {
+                id: 18,
+                category: 'toys',
+                icon: '🧸',
+                title: 'Katta ayiq peluş',
+                description: 'Yumshoq o\'yinchoq. 120cm balandlik',
+                oldPrice: '1 500 000',
+                newPrice: '900 000',
+                discount: '-40%',
+                features: ['Soft', '120cm', 'Cute']
+            },
+            {
+                id: 19,
+                category: 'toys',
+                icon: '🚗',
+                title: 'LEGO Technic to\'plami',
+                description: 'Mashinalar to\'plami. 1500+ qism',
+                oldPrice: '2 000 000',
+                newPrice: '1 400 000',
+                discount: '-30%',
+                features: ['1500+ Pieces', 'Technic', 'Cars']
+            },
+            {
+                id: 20,
+                category: 'toys',
+                icon: '🎲',
+                title: 'Aqlli o\'yin konsoli',
+                description: 'Bolalar uchun planshet. 100+ o\'yin',
+                oldPrice: '1 200 000',
+                newPrice: '720 000',
+                discount: '-40%',
+                features: ['100+ Games', 'Educational', 'Touch Screen']
+            }
+        ];
+
+        // Render ads
+        function renderAds(adsToRender) {
+            const grid = document.getElementById('adsGrid');
+            grid.innerHTML = '';
+
+            adsToRender.forEach(ad => {
+                const card = document.createElement('div');
+                card.className = 'ad-card';
+                card.innerHTML = `
+                    <div class="ad-banner">${ad.discount} CHEGIRMA</div>
+                    <div class="ad-image">${ad.icon}</div>
+                    <div class="ad-content">
+                        <div class="ad-category">${getCategoryName(ad.category)}</div>
+                        <h3 class="ad-title">${ad.title}</h3>
+                        <p class="ad-description">${ad.description}</p>
+                        <div class="ad-price-row">
+                            <span class="old-price">${ad.oldPrice} so'm</span>
+                            <span class="new-price">${ad.newPrice} so'm</span>
+                            <span class="discount-badge">${ad.discount}</span>
+                        </div>
+                        <div class="ad-features">
+                            ${ad.features.map(f => `<span class="feature-tag">${f}</span>`).join('')}
+                        </div>
+                        <button class="ad-button" onclick="buyNow('${ad.title}', '${ad.newPrice}')">
+                            Xarid qilish 🎁
+                        </button>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        function getCategoryName(cat) {
+            const names = {
+                'electronics': 'ELEKTRONIKA',
+                'fashion': 'MODA',
+                'home': 'UY-RO\'ZG\'OR',
+                'beauty': 'GO\'ZALLIK',
+                'toys': 'O\'YINCHOQLAR'
+            };
+            return names[cat] || 'BOSHQA';
+        }
+
+        function filterAds(category) {
+            // Update active button
+            document.querySelectorAll('.category-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            event.target.classList.add('active');
+
+            // Filter and render
+            const filtered = category === 'all' ? ads : ads.filter(ad => ad.category === category);
+            renderAds(filtered);
+        }
+
+        function buyNow(title, price) {
+            alert(`🎄 Xarid tasdiqlandi!\n\n📦 Mahsulot: ${title}\n💰 Narx: ${price} so'm\n\n✅ Tez orada operatorlarimiz siz bilan bog'lanishadi!\n🎁 Yangi Yil muborak!`);
+        }
+
+        // Initial render
+        renderAds(ads);
+    </script>
+</body>
+</html>
